@@ -1,0 +1,32 @@
+Step-1 – Home Screen
+
+Shows the game starting.
+
+Example:
+
+==============================
+      HANGMAN GAME
+==============================
+
+Word: _ _ _ _ _ _
+Remaining Attempts: 6
+
+Guessed Letters:
+Step-2 – During Gameplay
+Word: p _ _ _ _ _
+Remaining Attempts: 5
+
+Guessed Letters:
+p, a, x
+
+Enter a letter:
+Step-3 – Winning
+Congratulations!
+
+You guessed the word:
+PYTHON
+
+Step-4 – Losing
+Game Over!
+The word was:
+PYTHON
